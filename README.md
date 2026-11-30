@@ -13,7 +13,7 @@ https://x.com/addyosmani/status/2117512471930167377
 
 https://oreillyradar.substack.com/p/the-intent-debt
 
-They are written specifically targeting software engineers more broadly, but the techniques here are broadly applicable to any quantitative discipline.
+They are written specifically targeting software engineers, but the techniques are broadly applicable to any quantitative discipline. Happy thinking!
 
 ## The Cubic Sensor Project:
 
