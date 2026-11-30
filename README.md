@@ -1,8 +1,18 @@
 # Daniyal Hameedi: Independent Researcher.
 
-Daniyal Ali Hameedi is an Independent Researcher in Applied Mathematics and Theoretical Physics, and holds a Masters Degree in the latter from King's College London. Present interests include AI Safety, where I have become interested in multi-agent dynamics after various interesting discussions during the Iliad Intensive Course. More conventionally, I am also interested in the representation theory of the cubic sensor's infinite dimensional estimation algebra. I am open to collaboration on projects, and reachable via email at Daniyal.hameedi@outlook.com.
+Daniyal Ali Hameedi is a part time Independent Researcher working on Applied Mathematics and Theoretical Physics, and holds a Masters Degree in the latter from King's College London. Present interests include AI Safety and alignment. More conventionally, I am also interested in the representation theory of the cubic sensor's infinite dimensional estimation algebra. I am open to collaboration on projects, and reachable via email at Daniyal.hameedi@outlook.com.
 
 CV here: [CV](papers/DAH_CV_November_2026.pdf)
+
+## Critical Thinking in the AI era.
+
+I've been doing a considerable amount of thinking about how humans need to adapt to AI. Starting university, and knowing I wanted to go and eventually do a PhD, I thought my life would involve writing pages and pages of exciting math to discover esoteric things about the universe. Nothing could have excited me more. However it seems that the prospect of such an existence may be well and truly gone given that agents can write pages and pages of Lean code, as well as solve difficult problems for us more reliably (and quickly) than a grad student ever could. 
+
+Long-story short, here are some good articles on how to maintain critical thinking skills:
+https://x.com/addyosmani/status/2117512471930167377
+https://oreillyradar.substack.com/p/the-intent-debt
+
+They are written specifically targeting software engineers more broadly, but the techniques here are broadly applicable to any quantitative discipline.
 
 ## The Cubic Sensor Project:
 
