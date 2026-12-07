@@ -10,11 +10,11 @@ I've been doing a considerable amount of thinking about how humans need to adapt
 
 Long-story short, here are some good articles on how to maintain critical thinking skills and use AI related tools more effectively without becoming subject to LLM psychosis:
 
-[https://x.com/addyosmani/status/2117512471930167377]
+[Twitter Article](https://x.com/addyosmani/status/2117512471930167377)
 
-[https://oreillyradar.substack.com/p/the-intent-debt]
+[The Intent Debt](https://oreillyradar.substack.com/p/the-intent-debt)
 
-[https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/]
+[You have to be disagreeable to use AI well](https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/)
 
 They are written specifically targeting software engineers, but the techniques are broadly applicable to any quantitative discipline. Happy thinking!
 
