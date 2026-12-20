@@ -1,6 +1,6 @@
 # Independent Researcher.
 
-Daniyal Ali Hameedi is a part time Independent Researcher working on Applied Mathematics and Theoretical Physics, and holds a Masters Degree in the latter from King's College London. Present interests include AI Safety and alignment. More conventionally, I am also interested in the representation theory of the cubic sensor's infinite dimensional estimation algebra. I am open to collaboration on projects, and reachable via email at Daniyal.hameedi@outlook.com.
+Daniyal Ali Hameedi is a part-time Independent Researcher working on Applied Mathematics and Theoretical Physics, and holds a Masters Degree in the latter from King's College London. Present interests include AI Safety and alignment. More conventionally, I am also interested in the representation theory of the cubic sensor's infinite dimensional estimation algebra. I am open to collaboration on projects in Agent Foundations, and reachable via email at Daniyal.hameedi@outlook.com.
 
 CV here: [CV](papers/DAH_CV_November_2026.pdf)
 
@@ -21,15 +21,15 @@ They are written specifically targeting software engineers, but the techniques a
 ## Research Proposal: Symmetry Breaking of the Will:
 
 Can we solve behavioural underdetermination in RL Agents? How does this relate to the von-Neumann-Morgenstern notions of rationality? This research project seeks to answer these questions and more through the frameworks of RL Agents. Read the Research Proposal here: [read the paper (PDF)](papers/Symmetry_Breaking_of_the_Will_Research_Proposal_and_Technical_Note.pdf)
-
-## The Cubic Sensor Project:
-
-The Brockett-Mitter-Yau program of Estimation Algebras seeks to find so-called finite dimensional filters: a finite set of equations governing how a noisy statistical system evolves over time. This program breaks down in the case of the cubic sensor where the estimation algebra becomes infinite dimensional, and a no-go theorem proved by Ocone tells us that for cubic and higher order polynomial sensor models no finite exact filter is possible. However, those physicists familiar with $d=2$ CFT will no-doubt recall that the Virasoro Algebra is itself infinite dimensional, yet provides a framework for exactly solvable physical theories via the BPZ Minimal Models Framework. Such algebras have a reasonably well-understood so-called quasi-finite representation theory. We hope that this will allow us to find so-called quasi-finite filters: infinite dimensional filters which can nontheless be described with a finite presentation. Work on the project is on-going, but a summary of interesting results can be found here:
-[Read the paper (PDF)](papers/Cubic_Sensor_Notes.pdf)
-
 ## The Orbit/Sector Filter:
 
-The Markov Switching Multifractal Model of Asset Returns has been proven to outperform other more standard volatility models at both in and out of sample forecasting, yet these models remain difficult to run due to their high-dimensional state-space making filtering and state-inference expensive. However by permutation symmetry in the product emmission structure of the model, we can reduce this dimensionality by defining equivalence classes over state occupation number. [Read the Pre-print(arXiv)](https://arxiv.org/abs/2608.22864)
+The Markov Switching Multifractal Model of Asset Returns has been proven to outperform other more standard volatility models at both in and out of sample forecasting, yet these models remain difficult to run due to their high-dimensional state-space making filtering and state-inference expensive. However by permutation symmetry in the product emission structure of the model, we can reduce this dimensionality by defining equivalence classes over state occupation number. [Read the Pre-print(arXiv)](https://arxiv.org/abs/2608.22864)
+## The Cubic Sensor Project:
+
+The Brockett-Mitter-Yau program of Estimation Algebras seeks to find so-called finite dimensional filters: a finite set of equations governing how a noisy statistical system evolves over time. This program breaks down in the case of the cubic sensor where the estimation algebra becomes infinite-dimensional, and a no-go theorem proved by Ocone tells us that for cubic and higher order polynomial sensor models no finite exact filter is possible. However, those physicists familiar with $d=2$ CFT will no-doubt recall that the Virasoro Algebra is itself infinite-dimensional, yet provides a framework for exactly solvable physical theories via the BPZ Minimal Models Framework. Such algebras have a reasonably well-understood so-called quasi-finite representation theory. We hope that this will allow us to find so-called quasi-finite filters: infinite-dimensional filters which can nonetheless be described with a finite presentation. Work on the project is on-going, but a summary of interesting results can be found here:
+[Read the paper (PDF)](papers/Cubic_Sensor_Notes.pdf)
+
+
 
 ## Masters Thesis: 
 Regular and Logarithmic Conformal Invariance in Polymer Gelation with Professor Sarben Sarkar. Explored a naive LogCFT extension of the trivial $c=0$ percolation model leading to an incredibly rich structure with no finite operator product expansion. For those wishing to inspect this document, it has remained largely unedited since final submission and so contains a few grammatical, syntactic and spelling errors roughly commensurate with the difficulty of preparing the document for submission alongside preparation for final exams.
