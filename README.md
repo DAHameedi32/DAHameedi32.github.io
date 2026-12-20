@@ -1,4 +1,4 @@
-# Daniyal Hameedi: Independent Researcher.
+# Independent Researcher.
 
 Daniyal Ali Hameedi is a part time Independent Researcher working on Applied Mathematics and Theoretical Physics, and holds a Masters Degree in the latter from King's College London. Present interests include AI Safety and alignment. More conventionally, I am also interested in the representation theory of the cubic sensor's infinite dimensional estimation algebra. I am open to collaboration on projects, and reachable via email at Daniyal.hameedi@outlook.com.
 
