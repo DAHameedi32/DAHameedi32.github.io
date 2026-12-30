@@ -16,6 +16,8 @@ Long-story short, here are some good articles on how to maintain critical thinki
 
 [You have to be disagreeable to use AI well](https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/)
 
+[LLM's cant jump](https://openreview.net/pdf?id=klU4737opt)
+
 They are written specifically targeting software engineers, but the techniques are broadly applicable to any quantitative discipline. Happy thinking!
 
 ## Research Proposal: Symmetry Breaking of the Will:
