@@ -18,6 +18,8 @@ Long-story short, here are some good articles on how to maintain critical thinki
 
 [LLM's cant jump](https://openreview.net/pdf?id=klU4737opt)
 
+[Survival Kit for a (Young) Theoretical Physicist in the Age of AI](https://arxiv.org/pdf/2612.35589)
+
 They are written specifically targeting software engineers, but the techniques are broadly applicable to any quantitative discipline. Happy thinking!
 
 ## Research Proposal: Symmetry Breaking of the Will:
